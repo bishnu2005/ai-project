@@ -1,0 +1,13 @@
+
+.env
+
+__pycache__/
+*.pyc
+
+services/emotion/models/
+*.h5
+
+emotion-voice-ai-frontend/node_modules/
+
+
+*.log

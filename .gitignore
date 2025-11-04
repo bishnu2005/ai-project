@@ -1,13 +1,22 @@
-
 .env
+.env.*
+
+*.h5
+*.pt
+*.bin
+*.safetensors
+/models/
+services/*/models/
 
 __pycache__/
 *.pyc
+*.pyo
 
-services/emotion/models/
-*.h5
-
+node_modules/
 emotion-voice-ai-frontend/node_modules/
 
-
 *.log
+*.out
+*.DS_Store
+.vscode/
+.idea/
